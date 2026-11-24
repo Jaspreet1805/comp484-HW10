@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Your Giga Pet</title>
+    <meta name="description" content="A cool thing made with Glitch">
+    <link id="favicon" rel="icon" href="images/godzilla.jpg" type="image/jpeg">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="vendor/jquery-2.2.1.min.js" defer></script>
+    <script src="script.js" defer></script>
+    <script src="devtools.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <h1>
+        GODZILLA
+      </h1>
+    </header>
+
+    <main>
+      <section class="pet-image-container">
+      <!-- My Godzilla pet image -->
+      <img class="pet-image" src="images/godzilla.jpg" alt="Godzilla">
+      </section>
+      <section class="dashboard">
+        <div>Name: <strong><span class="name"></span></strong></div>
+        <div>Weight: <strong><span class="weight"></span> pounds</strong></div>
+        <div>Happiness: <strong><span class="happiness"></span> tail wags (per min)</strong></div>
+        <div class="button-container">
+          <button class="treat-button">
+            Treat
+          </button>
+          <button class="play-button">
+            Play
+          </button>
+          <button class="exercise-button">
+            Exercise
+          </button>
+          <button class="nap-button">
+            Take Nap
+          </button>
+        </div>
+        <p class="pet-comment"></p>
+      </section>
+    </main>
+
+    <details class="devtools-lab">
+      <summary>DevTools lab</summary>
+      <div class="lab-controls">
+        <button type="button" id="log-pet">Log pet status</button>
+        <button type="button" id="missing-image">Request missing image</button>
+        <button type="button" id="type-error">Trigger TypeError</button>
+        <button type="button" id="slow-handler">Run slow handler</button>
+      </div>
+      <p>Open the DevTools Console to see the diagnostics. The slow handler briefly blocks the page.</p>
+      <a href="?napBug=1">Open nap bug demo</a> · <a href="./">Open normal game</a>
+    </details>
+  </body>
+</html>
